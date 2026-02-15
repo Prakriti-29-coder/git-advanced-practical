@@ -1,3 +1,4 @@
 Initial content 1
 Second update in file1
 Feature-1 changes in file1
+Master different change in file1
