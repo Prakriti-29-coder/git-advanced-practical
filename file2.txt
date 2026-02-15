@@ -1,1 +1,2 @@
 Initial content 2
+Second update in file2
